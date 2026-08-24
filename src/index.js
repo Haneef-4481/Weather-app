@@ -68,7 +68,7 @@ function updateDisplay(address){
     weatherIcon.alt = displayData.conditions;
 
     temperature.dataset.unit = "f";
-    temperature.dataset.f = displayData.temp;
+    temperature.dataset.f = (displayData.temp).toFixed(0);
     temperature.dataset.c = ((displayData.temp-32)*5/9).toFixed(0);
     toggleUnit.textContent = "°C";
     });
@@ -92,4 +92,4 @@ function switchTemperatureUnits() {
     }
     }
 
-updateDisplay("Banglore");
+updateDisplay("Bangalore");
