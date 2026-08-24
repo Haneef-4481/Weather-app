@@ -13,18 +13,20 @@ export default {
             template: "./src/template.html",
         }),
     ],
-    moduel : [
+    module : {
+        rules : [
         {
-            rule: /\.html$/i,
+            test: /\.html$/i,
             use: ["html-loader"]
         }, 
         {
-            rule: /\.css$/i,
+            test: /\.css$/i,
             use: ["style-loader", "css-loader"]
         },
         {
-            rule: /\.(png|jpg|svg|jped|git)$/i,
-            use: "asset/resource"
-        }
-    ]
+            test: /\.(png|jpg|svg|jpeg|gif)$/i,
+            type: "asset/resource"
+        },
+    ],
+}
 }
